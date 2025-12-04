@@ -2,4 +2,4 @@ if(typeof stef === "undefined"){
     stef = {};   
 }
 
-stef.srv_loc = "https://jaibharatdistributors.com";
+stef.srv_loc = "https://jaibharatdistributors.com/genl/ejeeeejettwwbhw.php";
